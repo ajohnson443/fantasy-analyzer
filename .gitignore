@@ -1,5 +1,6 @@
-*.env
-.env.*
+.env
+.env.local
+!.env.example
 *.log
 __pycache__/
 *.pyc
@@ -10,3 +11,4 @@ build/
 venv/
 *.sqlite3
 *.db
+.claude/
