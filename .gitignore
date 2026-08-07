@@ -1,0 +1,12 @@
+*.env
+.env.*
+*.log
+__pycache__/
+*.pyc
+node_modules/
+dist/
+build/
+.venv/
+venv/
+*.sqlite3
+*.db
